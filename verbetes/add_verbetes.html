@@ -1,0 +1,34 @@
+<div class="form-container">
+    <h2>Adicionar um novo verbete</h2>
+    <p>Preencha os campos abaixo para adicionar um termo ao glossário inclusivo.</p>
+
+    <!-- O ID "form-adicionar-verbete" é fundamental para o JavaScript reconhecer o envio -->
+    <form id="form-adicionar-verbete">
+        
+        <div class="form-group">
+            <label for="input-nome">Nome do Verbete: *</label>
+            <input type="text" id="input-nome" name="nome_verbete" required placeholder="Ex: Acessibilidade Web">
+        </div>
+
+        <div class="form-group">
+            <label for="input-resumo">Resumo / Descrição: *</label>
+            <textarea id="input-resumo" name="resumo_verbete" rows="5" required placeholder="Escreva o significado ou explicação do verbete..."></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="input-url">URL de Referência (Opcional):</label>
+            <input type="url" id="input-url" name="url_verbete" placeholder="https://exemplo.com/artigo">
+        </div>
+
+        <div class="form-group">
+            <label for="input-thumbnail">URL da Imagem / Miniatura (Opcional):</label>
+            <input type="url" id="input-thumbnail" name="thumbnail" placeholder="https://exemplo.com/imagem.png">
+        </div>
+
+        <div class="form-actions">
+            <button type="submit" class="btn-submit">Salvar Verbete</button>
+            <button type="button" class="btn-cancel" id="btn-fechar-form">Cancelar</button>
+        </div>
+
+    </form>
+</div>

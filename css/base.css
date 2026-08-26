@@ -1,0 +1,19 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--color-bg-default) ;
+    margin: 0;
+    text-align: center;
+}
+
+/* EFEITO DE TRANSIÇÃO DO CONTEÚDO DINÂMICO
+
+/* Estado inicial do container (invisível) */
+#conteudo-dinamico {
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* Estado final do container (visível) */
+#conteudo-dinamico.mostrar {
+    opacity: 1;
+}

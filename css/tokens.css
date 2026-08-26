@@ -1,0 +1,48 @@
+:root {
+
+/*  Tokens Primitivos   */
+
+    /* Paleta Principal */
+    --bmo-light:      #dff2ee;
+    --bmo-green:      #65b4a3;
+    --bmo-dark:       #457a72;
+
+    --blush-light:    #f7d7dc;
+    --blush-red:      #d73566;
+    --blush-dark:     #902646;
+    
+    --solar-light:    #fdf9ef;
+    --solar-yellow:   #fbcd48;
+    --solar-dark:     #daad24;
+
+    /* Paleta Base */
+    --campus-white:   #fefefe;
+    --campus-gray:    #eaeeec;
+    --campus-gray-20: #c7ccca;
+    --campus-gray-40: #949997;
+    --campus-gray-60: #616664;
+    --campus-gray-80: #303331;
+    --campus-black:   #080f08;
+
+/*  Tokens Semânticos   */
+
+    /* Marca & Ações */
+    --color-primary:        var(--bmo-green);
+    --color-primary-hover:  var(--bmo-dark);
+    --color-primary-active: var(--bmo-light);
+
+    /* Superfícies & Fundo */
+    --color-bg-default:     var(--campus-gray);
+    --color-bg-blush:       var(--blush-light);
+    --color-bg-surface:     var(--campus-white);
+    --color-border:         var(--campus-gray-20);
+
+    /* Tipografia */
+    --color-text-main:      var(--campus-gray-80);
+    --color-text-muted:     var(--campus-gray-40);
+    --color-text-inverse:   var(--campus-white);
+
+    /* Feedback / Status */
+    --color-error:          var(--blush-red);
+    --color-success:        var(--solar-yellow);
+}

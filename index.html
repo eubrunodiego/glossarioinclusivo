@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Glossário Inclusivo</title>
+
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/base.css">
+
+</head>
+<body>
+
+    <header>
+        <h1>Glossário Inclusivo</h1>
+        <p>Aprendizagem acessível com LIBRAS, Braille e Informática</p>
+    </header>
+        
+    <section class="pesquisa">
+        <!-- Adicionamos um container relativo para que a lista flutue perfeitamente abaixo do input -->
+        <div style="position: relative; display: inline-block; width: 100%; max-width: 600px;">
+            
+            <!-- O seu input atual, mas agora com o ID "input-pesquisa" -->
+            <input type="text" id="input-pesquisa" placeholder="Procurar verbete" autocomplete="off">
+            
+            <!-- Esta lista vai mostrar os resultados da busca (começa escondida) -->
+            <ul id="lista-resultados" style="display: none; position: absolute; top: 100%; left: 0; width: 100%; background: #fff; border: 1px solid #ccc; list-style: none; padding: 0; margin: 2px 0 0 0; border-radius: 4px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); z-index: 1000;">
+            </ul>
+            
+        </div>
+        
+        <select id="select-verbetes" class="dropdown-pesquisa">
+            <option value="">Escolha um verbete aqui.</option>
+        </select>
+    </section>
+
+    <section class="cards">
+
+        <div class="card">
+            <h3>Conteúdos Recentes</h3>
+            <p>Visualize os últimos verbetes adicionados.</p>
+        </div>
+
+        <div class="card">
+            <h3>Mais Acessados</h3>
+            <p>Confira os conteúdos mais visitados.</p>
+        </div>
+
+        <div class="card">
+            <h3>Categorias</h3>
+            <p>LIBRAS, Braille, Informática e mais.</p>
+        </div>
+
+        <div class="card">
+            <h3>Tipos de Conteúdo</h3>
+            <p>Vídeos, textos, imagens e documentos.</p>
+        </div>
+    </section>
+    
+    <div id="conteudo-dinamico">
+    </div>
+
+    <nav class="btn">
+        <button id="btn-add-verbete">Adicionar Verbete</button>
+        <button>Cadastrar-se</button>
+        <button>Entrar</button>
+        <button>Configurações</button>
+    </nav>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
